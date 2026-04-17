@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-color-deep-green: #166534;
+  --color-color-earth-brown: #5C4033;
+  --color-color-gold-accent: #D4AF37;
+  --color-color-cream: #F5F0E6;
+  
+  --font-tajawal: 'IBM Plex Sans Arabic', sans-serif;
+  --font-inter: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    direction: rtl;
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+    color: var(--color-color-earth-brown);
+    background-color: #FAFAFA;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+}
